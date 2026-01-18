@@ -1,0 +1,521 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[french]{babel}
+\usepackage{geometry}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{xcolor}
+\usepackage{fancyhdr}
+\usepackage{amsmath}
+\usepackage{listings}
+\usepackage{tcolorbox}
+\usepackage{tabularx}
+\usepackage{hyperref}
+
+% Page layout
+\geometry{margin=2.5cm}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+
+% Colors
+\definecolor{titlebg}{RGB}{40, 60, 100}
+\definecolor{sectionbg}{RGB}{220, 230, 240}
+\definecolor{questionbg}{RGB}{245, 245, 250}
+\definecolor{codebg}{RGB}{240, 245, 250}
+
+% Title formatting
+\titleformat{\section}
+{\normalfont\Large\bfseries\color{titlebg}}
+{\thesection}{1em}{}
+
+\titleformat{\subsection}
+{\normalfont\large\bfseries\color{titlebg!80!black}}
+{\thesubsection}{1em}{}
+
+% Custom environments
+\newenvironment{questionbox}
+{\begin{tcolorbox}[colback=questionbg, colframe=titlebg!50, arc=3pt, boxrule=0.5pt]}
+{\end{tcolorbox}}
+
+\newenvironment{answerbox}
+{\begin{tcolorbox}[colback=white, colframe=green!50!black, arc=2pt, boxrule=0.3pt, leftrule=3pt]}
+{\end{tcolorbox}}
+
+\newenvironment{exambox}
+{\begin{tcolorbox}[colback=sectionbg, colframe=titlebg, arc=4pt, boxrule=1pt]}
+{\end{tcolorbox}}
+
+% Header and footer
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small Questions de Cours pour Architecture 2}
+\fancyhead[C]{\small B. Ahmed}
+\fancyhead[R]{\small Années 2021, 2024}
+\fancyfoot[C]{\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\footrulewidth}{0.4pt}
+
+% Document info
+\title{\Huge \textbf{Questions de Cours} \\ \Large Architecture des Ordinateurs 2}
+\author{\Large Professeur : B. Ahmed}
+\date{\large Collection des examens et questions d'étude}
+
+\begin{document}
+
+\maketitle
+
+\begin{center}
+\rule{0.8\textwidth}{0.5pt}
+\end{center}
+
+\vspace{20pt}
+
+\begin{abstract}
+Ce document rassemble les questions d'examen et d'étude pour le cours d'Architecture des Ordinateurs 2, enseigné par le Professeur B. Ahmed. Il contient les épreuves des années 2021 et 2024 ainsi qu'une collection complète de questions thématiques couvrant l'ensemble du programme.
+\end{abstract}
+
+\vspace{30pt}
+
+\tableofcontents
+
+\newpage
+
+% PART 1: EXAMS
+\section*{Partie I : Épreuves d'Examen}
+\addcontentsline{toc}{section}{Partie I : Épreuves d'Examen}
+
+\subsection*{Examen 2021 (5 points)}
+\begin{exambox}
+\textbf{Questions de compréhension}
+\end{exambox}
+
+\begin{enumerate}[leftmargin=*]
+    \item \begin{questionbox}
+        \textbf{Quelles propriétés peut-on associer à la technologie des mémoires mortes ?}
+        \begin{itemize}[label=$\square$]
+            \item Les mémoires mortes sont plus rapides que les mémoires vives.
+            \item Une PROM peut être programmée plusieurs fois.
+            \item \textbf{Une EEPROM est effaçable électriquement.} ✓
+            \item L'écriture dans une EPROM se fait en exposant la mémoire à des rayons ultraviolets.
+        \end{itemize}
+        \end{questionbox}
+    
+    \item \begin{questionbox}
+        \textbf{Une recherche dans une mémoire associative permet de répondre à la question :}
+        \begin{itemize}[label=$\square$]
+            \item La position X est-elle supérieure à la position Y ?
+            \item \textbf{Y a-t-il une position contenant la valeur A ?} ✓
+            \item La valeur A est-elle stockée à la position X ?
+            \item La valeur de la position X est-elle égale à la valeur de la position Y ?
+        \end{itemize}
+        \end{questionbox}
+    
+    \item \begin{questionbox}
+        \textbf{Une opération d'entrées/sorties est réalisée à l'aide d'un contrôleur de périphériques tel que :}
+        \begin{itemize}[label=$\square$]
+            \item Le contrôleur DMA fonctionne en mode par test d'état.
+            \item Le contrôleur DMA est toujours prioritaire pour les accès à la mémoire.
+            \item \textbf{Le processeur d'entrées/sorties exécute un programme canal.} ✓
+            \item Le contrôleur de périphériques peut être relié à des périphériques de nature différente.
+        \end{itemize}
+        \end{questionbox}
+    
+    \item \begin{questionbox}
+        \textbf{Une interruption matérielle est un signal émis par :}
+        \begin{itemize}[label=$\square$]
+            \item Le processeur chaque fois qu'il lance une opération de lecture de la mémoire centrale.
+            \item Un périphérique afin d'obtenir l'exécution par le processeur d'un service particulier.
+            \item \textbf{Un périphérique qui entraîne l'exécution d'une routine d'interruption.} ✓
+            \item Toutes ces réponses sont correctes.
+        \end{itemize}
+        \end{questionbox}
+    
+    \item \begin{questionbox}
+        \textbf{Quel(s) avantage(s) le séquenceur câblé présente-t-il par rapport au séquenceur microprogrammé ?}
+        \begin{itemize}[label=$\square$]
+            \item \textbf{Le séquenceur câblé est plus rapide que le séquenceur microprogrammé.} ✓
+            \item Le séquenceur câblé offre plus d'instructions que le séquenceur microprogrammé.
+            \item Le séquenceur câblé est plus simple à réaliser que le séquenceur microprogrammé.
+            \item Toutes ces réponses sont correctes.
+        \end{itemize}
+        \end{questionbox}
+\end{enumerate}
+
+\vspace{20pt}
+
+\subsection*{Examen 2024 (5 points)}
+\begin{exambox}
+\textbf{Exercice 01 : Questions de cours}
+\end{exambox}
+
+\begin{enumerate}[leftmargin=*]
+    \item \begin{questionbox}
+        \textbf{Dites si les assertions suivantes sont vraies ou fausses :}
+        \begin{enumerate}[label=(\alph*)]
+            \item Le temps d'accès à un mot dans une mémoire Dynamique varie selon sa position. \hfill \textbf{Faux} (0.25 pt)
+            \item La recherche dans une mémoire associative est séquentielle. \hfill \textbf{Faux} (0.25 pt)
+            \item Le taux de cache-hit augmente en augmentant la capacité du cache. \hfill \textbf{Vrai} (0.25 pt)
+            \item Un contrôleur de périphérique peut être relié à plusieurs périphériques de même type. \hfill \textbf{Vrai} (0.25 pt)
+        \end{enumerate}
+        \end{questionbox}
+    
+    \item \begin{questionbox}
+        \textbf{Proposez une solution pour réduire le nombre d'accès en mémoire centrale.}
+        \begin{answerbox}
+        Utiliser une mémoire cache. (0.5 pt)
+        \end{answerbox}
+        \end{questionbox}
+    
+    \item \begin{questionbox}
+        \textbf{Donnez le schéma détaillé d'une cellule mémoire de type DRAM.}
+        \begin{answerbox}
+        Voir le cours. (0.5 pt)
+        \end{answerbox}
+        \end{questionbox}
+    
+    \item \begin{questionbox}
+        \textbf{Quelle est la différence entre une Entrée/Sortie synchrone et une Entrée/Sortie asynchrone ?}
+        \begin{answerbox}
+        Voir le cours. (0.5 pt)
+        \end{answerbox}
+        \end{questionbox}
+    
+    \item \begin{questionbox}
+        \textbf{Quelle est la différence entre les deux techniques d'écriture dans une mémoire cache ?}
+        \begin{answerbox}
+        Voir le cours. (0.5 pt)
+        \end{answerbox}
+        \end{questionbox}
+    
+    \item \begin{questionbox}
+        \textbf{Citez les étapes de transfert d'un bloc de 400 caractères de la mémoire centrale vers un écran en mode Test d'état, sachant que l'adresse de début de la zone mémoire où se trouvent les caractères est 200.}
+        \begin{answerbox}
+        \begin{enumerate}[label=(\alph*)]
+            \item Lire le mot d'état du registre d'état du contrôleur
+            \item Si le périphérique et le contrôleur ne sont pas prêt aller à (a)
+            \item Charger la commande Écriture dans le Registre commande de contrôleur
+            \item Lire le mot d'état du contrôleur
+            \item Si le bit "registre de données vide" est à zéro, aller à (d)
+            \item Nombre de caractères = 400-1
+            \item adresse = 200+1
+            \item Si Nombre de caractères = 0 aller à (j)
+            \item Aller à (d)
+            \item Fin \hfill (2 pts)
+        \end{enumerate}
+        \end{answerbox}
+        \end{questionbox}
+\end{enumerate}
+
+\newpage
+
+% PART 2: STUDY QUESTIONS
+\section*{Partie II : Questions Thématiques d'Étude}
+\addcontentsline{toc}{section}{Partie II : Questions Thématiques d'Étude}
+
+\subsection{Questions sur les ROM}
+\begin{enumerate}[leftmargin=*]
+    \item \begin{questionbox}
+        \textbf{Quelles sont les principales caractéristiques d'une mémoire ROM ?}
+        \begin{answerbox}
+        La mémoire ROM est non volatile : elle conserve ses données même après la mise hors tension. Elle est utilisée pour stocker des données ou instructions immuables, comme les firmwares. Les données ne peuvent pas être modifiées ou écrites pendant l'exécution normale.
+        \end{answerbox}
+        \end{questionbox}
+    
+    \item \begin{questionbox}
+        \textbf{Expliquez la différence entre une ROM, PROM, EPROM et EEPROM.}
+        \begin{answerbox}
+        ROM : Les données sont gravées de manière permanente pendant la fabrication. \\
+        PROM : Programmable une seule fois après fabrication. \\
+        EPROM : Effaçable à l'aide de rayons UV et reprogrammable plusieurs fois. \\
+        EEPROM : Effaçable électriquement et reprogrammable sans outil externe.
+        \end{answerbox}
+        \end{questionbox}
+    
+    \item \begin{questionbox}
+        \textbf{Décrivez une application courante des mémoires ROM dans les systèmes embarqués.}
+        \begin{answerbox}
+        Les mémoires ROM sont utilisées pour stocker les firmwares et les programmes de démarrage (bootloaders) dans les systèmes embarqués.
+        \end{answerbox}
+        \end{questionbox}
+    
+    \item \begin{questionbox}
+        \textbf{Pourquoi les ROM sont-elles considérées comme des mémoires non volatiles ?}
+        \begin{answerbox}
+        Les ROM stockent des données qui restent intactes même lorsque l'alimentation est coupée, car elles ne nécessitent pas de source d'énergie pour conserver les informations.
+        \end{answerbox}
+        \end{questionbox}
+    
+    \item \begin{questionbox}
+        \textbf{Comparez les représentations logiques et compactes des mémoires ROM avec un exemple.}
+        \begin{answerbox}
+        La représentation logique montre chaque cellule mémoire individuellement, tandis que la représentation compacte utilise des symboles pour représenter des blocs de mémoire, ce qui rend les schémas plus lisibles.
+        \end{answerbox}
+        \end{questionbox}
+    
+    \item \begin{questionbox}
+        \textbf{Comment fonctionne une mémoire Flash par rapport à une EEPROM ?}
+        \begin{answerbox}
+        La mémoire Flash est une forme d'EEPROM qui permet l'effacement et la reprogrammation par blocs plutôt que par octets individuels, ce qui la rend plus rapide pour les opérations de masse.
+        \end{answerbox}
+        \end{questionbox}
+\end{enumerate}
+
+\subsection{Questions sur les RAM}
+\begin{enumerate}[leftmargin=*, start=1]
+    \item \begin{questionbox}
+        \textbf{Comparez les mémoires DRAM et SRAM en termes de structure, vitesse et consommation d'énergie.}
+        \begin{answerbox}
+        DRAM : Structure simple, plus lente, nécessite un rafraîchissement périodique, consomme moins d'énergie. \\
+        SRAM : Structure complexe, plus rapide, ne nécessite pas de rafraîchissement, consommation d'énergie plus élevée.
+        \end{answerbox}
+        \end{questionbox}
+    
+    \item \begin{questionbox}
+        \textbf{Décrivez le processus de rafraîchissement dans une DRAM. Pourquoi est-il nécessaire ?}
+        \begin{answerbox}
+        Le processus de rafraîchissement relit et réécrit périodiquement les données dans les cellules DRAM car les condensateurs perdent leur charge avec le temps, ce qui pourrait entraîner une perte de données.
+        \end{answerbox}
+        \end{questionbox}
+    
+    \item \begin{questionbox}
+        \textbf{Expliquez comment une cellule mémoire DRAM stocke un bit d'information.}
+        \begin{answerbox}
+        Une cellule DRAM utilise un condensateur pour stocker un bit (1 ou 0) et un transistor pour accéder à la charge du condensateur.
+        \end{answerbox}
+        \end{questionbox}
+    
+    \item \begin{questionbox}
+        \textbf{Quelles sont les étapes nécessaires pour lire un bit dans une mémoire SRAM ?}
+        \begin{answerbox}
+        1. Activer la ligne de mot (word line) \\
+        2. Lire la valeur stockée dans la cellule à bistables \\
+        3. Désactiver la ligne de mot.
+        \end{answerbox}
+        \end{questionbox}
+    
+    \item \begin{questionbox}
+        \textbf{Donnez un exemple d'utilisation typique des mémoires SRAM dans un ordinateur.}
+        \begin{answerbox}
+        Pour des mémoires cache, où la vitesse est primordiale et la taille limitée.
+        \end{answerbox}
+        \end{questionbox}
+\end{enumerate}
+
+\subsection{Questions sur les SAM (Sequential Access Memory)}
+\begin{enumerate}[leftmargin=*, start=1]
+    \item \begin{questionbox}
+        \textbf{Expliquez la différence entre les mémoires FIFO et LIFO.}
+        \begin{answerbox}
+        FIFO (First In, First Out) : Les données sont retirées dans l'ordre d'arrivée. \\
+        LIFO (Last In, First Out) : Les données les plus récentes sont retirées en premier.
+        \end{answerbox}
+        \end{questionbox}
+    
+    \item \begin{questionbox}
+        \textbf{Décrivez le rôle des bascules (« flip-flops ») dans une mémoire FIFO.}
+        \begin{answerbox}
+        Les bascules stockent les données temporairement et maintiennent leur état jusqu'à ce qu'elles soient lues ou remplacées.
+        \end{answerbox}
+        \end{questionbox}
+    
+    \item \begin{questionbox}
+        \textbf{Peut-on créer une mémoire FIFO en utilisant des registres à décalage ? Justifiez votre réponse.}
+        \begin{answerbox}
+        Non, car chaque lecture déplace toutes les données, ce qui provoque des pertes et rend l'accès inefficace pour une vraie FIFO.
+        \end{answerbox}
+        \end{questionbox}
+    
+    \item \begin{questionbox}
+        \textbf{Quelles sont les limites des mémoires LIFO et FIFO en termes d'accès ?}
+        \begin{answerbox}
+        Elles ne permettent pas d'accéder directement à un élément arbitraire, seulement au premier (FIFO) ou dernier (LIFO) élément.
+        \end{answerbox}
+        \end{questionbox}
+    
+    \item \begin{questionbox}
+        \textbf{Quels types d'applications nécessitent l'utilisation des mémoires SAM ?}
+        \begin{answerbox}
+        Gestion des flux dans les communications réseau, piles d'exécution dans les processeurs, buffers dans les systèmes d'entrée/sortie.
+        \end{answerbox}
+        \end{questionbox}
+\end{enumerate}
+
+\subsection{Questions sur les CAM (Content Addressable Memory)}
+\begin{enumerate}[leftmargin=*, start=1]
+    \item \begin{questionbox}
+        \textbf{Qu'est-ce qu'une mémoire CAM et en quoi diffère-t-elle des RAM traditionnelles ?}
+        \begin{answerbox}
+        Une CAM permet de rechercher des données par leur contenu, tandis qu'une RAM utilise des adresses.
+        \end{answerbox}
+        \end{questionbox}
+    
+    \item \begin{questionbox}
+        \textbf{Décrivez un exemple d'utilisation d'une CAM dans un routeur réseau.}
+        \begin{answerbox}
+        Tables de routage dans les routeurs réseau pour rechercher rapidement les adresses IP de destination.
+        \end{answerbox}
+        \end{questionbox}
+    
+    \item \begin{questionbox}
+        \textbf{Expliquez le processus de recherche dans une CAM. Comment l'efficacité est-elle obtenue ?}
+        \begin{answerbox}
+        La recherche compare simultanément la donnée recherchée avec toutes les entrées stockées, permettant une recherche en temps constant O(1).
+        \end{answerbox}
+        \end{questionbox}
+    
+    \item \begin{questionbox}
+        \textbf{Quels sont les avantages et les inconvénients des mémoires CAM ?}
+        \begin{answerbox}
+        Avantages : Vitesse élevée pour des recherches de correspondance directe. \\
+        Inconvénients : Coût élevé et consommation énergétique importante.
+        \end{answerbox}
+        \end{questionbox}
+    
+    \item \begin{questionbox}
+        \textbf{Comparez les CAM binaires et ternaires.}
+        \begin{answerbox}
+        Une CAM ternaire prend en charge un état 'neutre' ('don't care') en plus de 0 et 1, permettant des recherches partielles.
+        \end{answerbox}
+        \end{questionbox}
+\end{enumerate}
+
+\subsection{Questions sur la mémoire cache}
+\begin{enumerate}[leftmargin=*, start=1]
+    \item \begin{questionbox}
+        \textbf{Qu'est-ce que le 'taux de cache-hit' ? Pourquoi est-il important dans les performances globales ?}
+        \begin{answerbox}
+        Le pourcentage d'accès à la mémoire où les données sont trouvées dans le cache. Un taux élevé réduit les accès à la mémoire principale, améliorant les performances.
+        \end{answerbox}
+        \end{questionbox}
+    
+    \item \begin{questionbox}
+        \textbf{Comparez les stratégies de remplacement dans une mémoire cache : FIFO, LRU, Random.}
+        \begin{answerbox}
+        FIFO : remplace la plus ancienne entrée. \\
+        LRU : remplace l'entrée la moins récemment utilisée. \\
+        Random : remplace une entrée aléatoire.
+        \end{answerbox}
+        \end{questionbox}
+    
+    \item \begin{questionbox}
+        \textbf{Expliquez le principe de localité dans la mémoire cache (localité spatiale et temporelle).}
+        \begin{answerbox}
+        Temporelle : Les données récemment utilisées ont plus de chances d'être réutilisées. \\
+        Spatiale : Les données proches en mémoire ont tendance à être utilisées ensemble.
+        \end{answerbox}
+        \end{questionbox}
+    
+    \item \begin{questionbox}
+        \textbf{Donnez un exemple d'application où l'utilisation d'une mémoire cache est indispensable.}
+        \begin{answerbox}
+        Exécution rapide d'instructions fréquentes dans les processeurs.
+        \end{answerbox}
+        \end{questionbox}
+    
+    \item \begin{questionbox}
+        \textbf{Pourquoi une mémoire cache est-elle souvent divisée en niveaux (L1, L2, L3) ?}
+        \begin{answerbox}
+        Chaque niveau offre un compromis entre vitesse et capacité pour améliorer les performances globales.
+        \end{answerbox}
+        \end{questionbox}
+\end{enumerate}
+
+\subsection{Questions sur les modes d'I/O (Input/Output)}
+\begin{enumerate}[leftmargin=*, start=1]
+    \item \begin{questionbox}
+        \textbf{Comparez les modes d'I/O suivants : I/O programmée, I/O par interruption, et I/O via DMA.}
+        \begin{answerbox}
+        I/O programmée : CPU vérifie périodiquement. \\
+        I/O par interruption : Périphérique alerte CPU. \\
+        I/O DMA : Transfert direct sans CPU.
+        \end{answerbox}
+        \end{questionbox}
+    
+    \item \begin{questionbox}
+        \textbf{Expliquez le rôle des lignes de sélection et des lignes de commande dans les interfaces I/O.}
+        \begin{answerbox}
+        Lignes de sélection : identifient le périphérique. \\
+        Lignes de commande : contrôlent les opérations (lecture/écriture).
+        \end{answerbox}
+        \end{questionbox}
+    
+    \item \begin{questionbox}
+        \textbf{Décrivez les étapes nécessaires pour transférer un bloc de données d'un périphérique vers la mémoire centrale.}
+        \begin{answerbox}
+        1. Initialisation du contrôleur \\
+        2. Configuration des paramètres \\
+        3. Début du transfert \\
+        4. Vérification d'état \\
+        5. Fin du transfert
+        \end{answerbox}
+        \end{questionbox}
+    
+    \item \begin{questionbox}
+        \textbf{Quels sont les avantages d'utiliser un canal DMA pour les opérations d'I/O ?}
+        \begin{answerbox}
+        Libère le CPU pendant les transferts, réduit la surcharge d'interruptions, augmente les performances globales.
+        \end{answerbox}
+        \end{questionbox}
+    
+    \item \begin{questionbox}
+        \textbf{Donnez un exemple où l'I/O par interruption est plus avantageuse que l'I/O programmée.}
+        \begin{answerbox}
+        Dans les systèmes temps réel où les périphériques doivent être servis immédiatement lorsqu'ils sont prêts.
+        \end{answerbox}
+        \end{questionbox}
+\end{enumerate}
+
+\subsection{Questions générales d'architecture}
+\begin{enumerate}[leftmargin=*, start=1]
+    \item \begin{questionbox}
+        \textbf{Quelles sont les principales différences entre une mémoire volatile et une mémoire non volatile ?}
+        \begin{answerbox}
+        Volatile : perd ses données sans alimentation. \\
+        Non volatile : conserve les données sans alimentation.
+        \end{answerbox}
+        \end{questionbox}
+    
+    \item \begin{questionbox}
+        \textbf{Expliquez l'importance de l'optimisation de la mémoire dans les systèmes embarqués.}
+        \begin{answerbox}
+        Réduit la consommation d'énergie, améliore les performances, minimise les coûts dans les systèmes à ressources limitées.
+        \end{answerbox}
+        \end{questionbox}
+    
+    \item \begin{questionbox}
+        \textbf{Comparez les différents types de bus utilisés pour connecter la mémoire et les périphériques (bus de données, bus d'adresse, bus de commande).}
+        \begin{answerbox}
+        Bus de données : transfert des données. \\
+        Bus d'adresse : spécifie l'emplacement. \\
+        Bus de commande : contrôle les opérations.
+        \end{answerbox}
+        \end{questionbox}
+    
+    \item \begin{questionbox}
+        \textbf{Comment les technologies modernes comme la mémoire Flash et les SSD ont-elles révolutionné le stockage des données ?}
+        \begin{answerbox}
+        Elles ont considérablement augmenté les vitesses d'accès, réduit la taille physique, amélioré la fiabilité par rapport aux disques mécaniques.
+        \end{answerbox}
+        \end{questionbox}
+    
+    \item \begin{questionbox}
+        \textbf{Quels sont les principaux défis liés à l'augmentation des capacités des mémoires modernes ?}
+        \begin{answerbox}
+        Consommation d'énergie, dissipation thermique, latence, coût de fabrication, fiabilité à haute densité.
+        \end{answerbox}
+        \end{questionbox}
+\end{enumerate}
+
+\vspace{20pt}
+
+\begin{center}
+\rule{0.8\textwidth}{0.5pt}
+\end{center}
+
+\begin{center}
+\large \textbf{Credit : B. Ahmed} \\
+\small A very cool guy
+\end{center}
+
+\end{document}
