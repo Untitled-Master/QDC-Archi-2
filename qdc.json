@@ -1,0 +1,365 @@
+{
+  "exam_archive": [
+    {
+      "exam_year": 2021,
+      "course": "Archi 2",
+      "instructor": "B. Ahmed",
+      "exam_title": "Questions de compréhension",
+      "total_points": 5,
+      "questions": [
+        {
+          "question_number": 1,
+          "question_text": "Quelles propriétés peut-on associer à la technologie des mémoires mortes ?",
+          "options": [
+            "Les mémoires mortes sont plus rapides que les mémoires vives.",
+            "Une PROM peut être programmée plusieurs fois.",
+            "Une EEPROM est effaçable électriquement.",
+            "L'écriture dans une EPROM se fait en exposant la mémoire à des rayons ultraviolets."
+          ],
+          "correct_answer": "Une EEPROM est effaçable électriquement."
+        },
+        {
+          "question_number": 2,
+          "question_text": "Une recherche dans une mémoire associative permet de répondre à la question :",
+          "options": [
+            "La position X est-elle supérieure à la position Y ?",
+            "Y a-t-il une position contenant la valeur A ?",
+            "La valeur A est-elle stockée à la position X ?",
+            "La valeur de la position X est-elle égale à la valeur de la position Y ?"
+          ],
+          "correct_answer": "Y a-t-il une position contenant la valeur A ?"
+        },
+        {
+          "question_number": 3,
+          "question_text": "Une opération d'entrées/sorties est réalisée à l'aide d'un contrôleur de périphériques tel que :",
+          "options": [
+            "Le contrôleur DMA fonctionne en mode par test d'état.",
+            "Le contrôleur DMA est toujours prioritaire pour les accès à la mémoire.",
+            "Le processeur d'entrées/sorties exécute un programme canal.",
+            "Le contrôleur de périphériques peut être relié à des périphériques de nature différente."
+          ],
+          "correct_answer": "Le processeur d'entrées/sorties exécute un programme canal."
+        },
+        {
+          "question_number": 4,
+          "question_text": "Une interruption matérielle est un signal émis par :",
+          "options": [
+            "Le processeur chaque fois qu'il lance une opération de lecture de la mémoire centrale.",
+            "Un périphérique afin d'obtenir l'exécution par le processeur d'un service particulier.",
+            "Un périphérique qui entraîne l'exécution d'une routine d'interruption.",
+            "Toutes ces réponses sont correctes."
+          ],
+          "correct_answer": "Un périphérique qui entraîne l'exécution d'une routine d'interruption."
+        },
+        {
+          "question_number": 5,
+          "question_text": "Quel(s) avantage(s) le séquenceur câblé présente-t-il par rapport au séquenceur microprogrammé ?",
+          "options": [
+            "Le séquenceur câblé est plus rapide que le séquenceur microprogrammé.",
+            "Le séquenceur câblé offre plus d'instructions que le séquenceur microprogrammé.",
+            "Le séquenceur câblé est plus simple à réaliser que le séquenceur microprogrammé.",
+            "Toutes ces réponses sont correctes."
+          ],
+          "correct_answer": "Le séquenceur câblé est plus rapide que le séquenceur microprogrammé."
+        }
+      ]
+    },
+    {
+      "exam_year": 2024,
+      "course": "Archi 2",
+      "instructor": "B. Ahmed",
+      "exam_title": "Exercice 01 (Questions de cours)",
+      "total_points": 5,
+      "questions": [
+        {
+          "question_number": 1,
+          "question_text": "Dites si les assertions suivantes sont vraies ou fausses :",
+          "subquestions": [
+            {
+              "part": "a",
+              "question_text": "Le temps d'accès à un mot dans une mémoire Dynamique varie selon sa position.",
+              "answer": "Faux",
+              "points": 0.25
+            },
+            {
+              "part": "b",
+              "question_text": "La recherche dans une mémoire associative est séquentielle.",
+              "answer": "Faux",
+              "points": 0.25
+            },
+            {
+              "part": "c",
+              "question_text": "Le taux de cache-hit augmente en augmentant la capacité du cache.",
+              "answer": "Vrai",
+              "points": 0.25
+            },
+            {
+              "part": "d",
+              "question_text": "Un contrôleur de périphérique peut être relié à plusieurs périphériques de même type.",
+              "answer": "Vrai",
+              "points": 0.25
+            }
+          ]
+        },
+        {
+          "question_number": 2,
+          "question_text": "Proposez une solution pour réduire le nombre d'accès en mémoire centrale.",
+          "answer": "Utiliser une mémoire cache.",
+          "points": 0.5
+        },
+        {
+          "question_number": 3,
+          "question_text": "Donnez le schéma détaillé d'une cellule mémoire de type DRAM.",
+          "answer": "Voir le cours.",
+          "points": 0.5
+        },
+        {
+          "question_number": 4,
+          "question_text": "Quelle est la différence entre une Entrée/Sortie synchrone et une Entrée/Sortie asynchrone ?",
+          "answer": "Voir le cours.",
+          "points": 0.5
+        },
+        {
+          "question_number": 5,
+          "question_text": "Quelle est la différence entre les deux techniques d'écriture dans une mémoire cache ?",
+          "answer": "Voir le cours.",
+          "points": 0.5
+        },
+        {
+          "question_number": 6,
+          "question_text": "Citez les étapes de transfert d'un bloc de 400 caractères de la mémoire centrale vers un écran en mode Test d'état, sachant que l'adresse de début de la zone mémoire où se trouvent les caractères est 200.",
+          "answer_steps": [
+            "(a) Lire le mot d'état du registre d'état du contrôleur",
+            "(b) Si le périphérique et le contrôleur ne sont pas prêt aller à (a)",
+            "(c) Charger la commande Écriture dans le Registre commande de contrôleur",
+            "(d) Lire le mot d'état du contrôleur",
+            "(e) Si le bit 'registre de données vide' est à zéro, aller à (d)",
+            "(f) Nombre de caractères = 400-1",
+            "(g) adresse = 200+1",
+            "(h) Si Nombre de caractères = 0 aller à (j)",
+            "(i) Aller à (d)",
+            "(j) Fin"
+          ],
+          "points": 2
+        }
+      ]
+    }
+  ],
+  "study_questions": [
+    {
+      "category": "Questions sur les ROM",
+      "questions": [
+        {
+          "question_number": 1,
+          "question_text": "Quelles sont les principales caractéristiques d'une mémoire ROM ?",
+          "answer": "La mémoire ROM est non volatile : elle conserve ses données même après la mise hors tension. Elle est utilisée pour stocker des données ou instructions immuables, comme les firmwares. Les données ne peuvent pas être modifiées ou écrites pendant l'exécution normale."
+        },
+        {
+          "question_number": 2,
+          "question_text": "Expliquez la différence entre une ROM, PROM, EPROM et EEPROM.",
+          "answer": "ROM : Les données sont gravées de manière permanente pendant la fabrication. PROM : Programmable une seule fois après fabrication. EPROM : Effaçable à l'aide de rayons UV et reprogrammable plusieurs fois. EEPROM : Effaçable électriquement et reprogrammable sans outil externe."
+        },
+        {
+          "question_number": 3,
+          "question_text": "Décrivez une application courante des mémoires ROM dans les systèmes embarqués.",
+          "answer": "Les mémoires ROM sont utilisées pour stocker les firmwares et les programmes de démarrage (bootloaders) dans les systèmes embarqués."
+        },
+        {
+          "question_number": 4,
+          "question_text": "Pourquoi les ROM sont-elles considérées comme des mémoires non volatiles ?",
+          "answer": "Les ROM stockent des données qui restent intactes même lorsque l'alimentation est coupée, car elles ne nécessitent pas de source d'énergie pour conserver les informations."
+        },
+        {
+          "question_number": 5,
+          "question_text": "Comparez les représentations logiques et compactes des mémoires ROM avec un exemple.",
+          "answer": "La représentation logique montre chaque cellule mémoire individuellement, tandis que la représentation compacte utilise des symboles pour représenter des blocs de mémoire, ce qui rend les schémas plus lisibles."
+        },
+        {
+          "question_number": 6,
+          "question_text": "Comment fonctionne une mémoire Flash par rapport à une EEPROM ?",
+          "answer": "La mémoire Flash est une forme d'EEPROM qui permet l'effacement et la reprogrammation par blocs plutôt que par octets individuels, ce qui la rend plus rapide pour les opérations de masse."
+        }
+      ]
+    },
+    {
+      "category": "Questions sur les RAM",
+      "questions": [
+        {
+          "question_number": 1,
+          "question_text": "Comparez les mémoires DRAM et SRAM en termes de structure, vitesse et consommation d'énergie.",
+          "answer": "DRAM : Structure simple, plus lente, nécessite un rafraîchissement périodique, consomme moins d'énergie. SRAM : Structure complexe, plus rapide, ne nécessite pas de rafraîchissement, consommation d'énergie plus élevée."
+        },
+        {
+          "question_number": 2,
+          "question_text": "Décrivez le processus de rafraîchissement dans une DRAM. Pourquoi est-il nécessaire ?",
+          "answer": "Le processus de rafraîchissement relit et réécrit périodiquement les données dans les cellules DRAM car les condensateurs perdent leur charge avec le temps, ce qui pourrait entraîner une perte de données."
+        },
+        {
+          "question_number": 3,
+          "question_text": "Expliquez comment une cellule mémoire DRAM stocke un bit d'information.",
+          "answer": "Une cellule DRAM utilise un condensateur pour stocker un bit (1 ou 0) et un transistor pour accéder à la charge du condensateur."
+        },
+        {
+          "question_number": 4,
+          "question_text": "Quelles sont les étapes nécessaires pour lire un bit dans une mémoire SRAM ?",
+          "answer": "1. Activer la ligne de mot (word line) 2. Lire la valeur stockée dans la cellule à bistables 3. Désactiver la ligne de mot."
+        },
+        {
+          "question_number": 5,
+          "question_text": "Donnez un exemple d'utilisation typique des mémoires SRAM dans un ordinateur.",
+          "answer": "Pour des mémoires cache, où la vitesse est primordiale et la taille limitée."
+        }
+      ]
+    },
+    {
+      "category": "Questions sur les SAM (Sequential Access Memory)",
+      "questions": [
+        {
+          "question_number": 1,
+          "question_text": "Expliquez la différence entre les mémoires FIFO et LIFO.",
+          "answer": "FIFO (First In, First Out) : Les données sont retirées dans l'ordre d'arrivée. LIFO (Last In, First Out) : Les données les plus récentes sont retirées en premier."
+        },
+        {
+          "question_number": 2,
+          "question_text": "Décrivez le rôle des bascules (« flip-flops ») dans une mémoire FIFO.",
+          "answer": "Les bascules stockent les données temporairement et maintiennent leur état jusqu'à ce qu'elles soient lues ou remplacées."
+        },
+        {
+          "question_number": 3,
+          "question_text": "Peut-on créer une mémoire FIFO en utilisant des registres à décalage ? Justifiez votre réponse.",
+          "answer": "Non, car chaque lecture déplace toutes les données, ce qui provoque des pertes et rend l'accès inefficace pour une vraie FIFO."
+        },
+        {
+          "question_number": 4,
+          "question_text": "Quelles sont les limites des mémoires LIFO et FIFO en termes d'accès ?",
+          "answer": "Elles ne permettent pas d'accéder directement à un élément arbitraire, seulement au premier (FIFO) ou dernier (LIFO) élément."
+        },
+        {
+          "question_number": 5,
+          "question_text": "Quels types d'applications nécessitent l'utilisation des mémoires SAM ?",
+          "answer": "Gestion des flux dans les communications réseau, piles d'exécution dans les processeurs, buffers dans les systèmes d'entrée/sortie."
+        }
+      ]
+    },
+    {
+      "category": "Questions sur les CAM (Content Addressable Memory)",
+      "questions": [
+        {
+          "question_number": 1,
+          "question_text": "Qu'est-ce qu'une mémoire CAM et en quoi diffère-t-elle des RAM traditionnelles ?",
+          "answer": "Une CAM permet de rechercher des données par leur contenu, tandis qu'une RAM utilise des adresses."
+        },
+        {
+          "question_number": 2,
+          "question_text": "Décrivez un exemple d'utilisation d'une CAM dans un routeur réseau.",
+          "answer": "Tables de routage dans les routeurs réseau pour rechercher rapidement les adresses IP de destination."
+        },
+        {
+          "question_number": 3,
+          "question_text": "Expliquez le processus de recherche dans une CAM. Comment l'efficacité est-elle obtenue ?",
+          "answer": "La recherche compare simultanément la donnée recherchée avec toutes les entrées stockées, permettant une recherche en temps constant O(1)."
+        },
+        {
+          "question_number": 4,
+          "question_text": "Quels sont les avantages et les inconvénients des mémoires CAM ?",
+          "answer": "Avantages : Vitesse élevée pour des recherches de correspondance directe. Inconvénients : Coût élevé et consommation énergétique importante."
+        },
+        {
+          "question_number": 5,
+          "question_text": "Comparez les CAM binaires et ternaires.",
+          "answer": "Une CAM ternaire prend en charge un état 'neutre' ('don't care') en plus de 0 et 1, permettant des recherches partielles."
+        }
+      ]
+    },
+    {
+      "category": "Questions sur la mémoire cache",
+      "questions": [
+        {
+          "question_number": 1,
+          "question_text": "Qu'est-ce que le 'taux de cache-hit' ? Pourquoi est-il important dans les performances globales ?",
+          "answer": "Le pourcentage d'accès à la mémoire où les données sont trouvées dans le cache. Un taux élevé réduit les accès à la mémoire principale, améliorant les performances."
+        },
+        {
+          "question_number": 2,
+          "question_text": "Comparez les stratégies de remplacement dans une mémoire cache : FIFO, LRU, Random.",
+          "answer": "FIFO : remplace la plus ancienne entrée. LRU : remplace l'entrée la moins récemment utilisée. Random : remplace une entrée aléatoire."
+        },
+        {
+          "question_number": 3,
+          "question_text": "Expliquez le principe de localité dans la mémoire cache (localité spatiale et temporelle).",
+          "answer": "Temporelle : Les données récemment utilisées ont plus de chances d'être réutilisées. Spatiale : Les données proches en mémoire ont tendance à être utilisées ensemble."
+        },
+        {
+          "question_number": 4,
+          "question_text": "Donnez un exemple d'application où l'utilisation d'une mémoire cache est indispensable.",
+          "answer": "Exécution rapide d'instructions fréquentes dans les processeurs."
+        },
+        {
+          "question_number": 5,
+          "question_text": "Pourquoi une mémoire cache est-elle souvent divisée en niveaux (L1, L2, L3) ?",
+          "answer": "Chaque niveau offre un compromis entre vitesse et capacité pour améliorer les performances globales."
+        }
+      ]
+    },
+    {
+      "category": "Questions sur les modes d'I/O (Input/Output)",
+      "questions": [
+        {
+          "question_number": 1,
+          "question_text": "Comparez les modes d'I/O suivants : I/O programmée, I/O par interruption, et I/O via DMA.",
+          "answer": "I/O programmée : CPU vérifie périodiquement. I/O par interruption : Périphérique alerte CPU. I/O DMA : Transfert direct sans CPU."
+        },
+        {
+          "question_number": 2,
+          "question_text": "Expliquez le rôle des lignes de sélection et des lignes de commande dans les interfaces I/O.",
+          "answer": "Lignes de sélection : identifient le périphérique. Lignes de commande : contrôlent les opérations (lecture/écriture)."
+        },
+        {
+          "question_number": 3,
+          "question_text": "Décrivez les étapes nécessaires pour transférer un bloc de données d'un périphérique vers la mémoire centrale.",
+          "answer": "1. Initialisation du contrôleur 2. Configuration des paramètres 3. Début du transfert 4. Vérification d'état 5. Fin du transfert"
+        },
+        {
+          "question_number": 4,
+          "question_text": "Quels sont les avantages d'utiliser un canal DMA pour les opérations d'I/O ?",
+          "answer": "Libère le CPU pendant les transferts, réduit la surcharge d'interruptions, augmente les performances globales."
+        },
+        {
+          "question_number": 5,
+          "question_text": "Donnez un exemple où l'I/O par interruption est plus avantageuse que l'I/O programmée.",
+          "answer": "Dans les systèmes temps réel où les périphériques doivent être servis immédiatement lorsqu'ils sont prêts."
+        }
+      ]
+    },
+    {
+      "category": "Questions générales d'architecture",
+      "questions": [
+        {
+          "question_number": 1,
+          "question_text": "Quelles sont les principales différences entre une mémoire volatile et une mémoire non volatile ?",
+          "answer": "Volatile : perd ses données sans alimentation. Non volatile : conserve les données sans alimentation."
+        },
+        {
+          "question_number": 2,
+          "question_text": "Expliquez l'importance de l'optimisation de la mémoire dans les systèmes embarqués.",
+          "answer": "Réduit la consommation d'énergie, améliore les performances, minimise les coûts dans les systèmes à ressources limitées."
+        },
+        {
+          "question_number": 3,
+          "question_text": "Comparez les différents types de bus utilisés pour connecter la mémoire et les périphériques (bus de données, bus d'adresse, bus de commande).",
+          "answer": "Bus de données : transfert des données. Bus d'adresse : spécifie l'emplacement. Bus de commande : contrôle les opérations."
+        },
+        {
+          "question_number": 4,
+          "question_text": "Comment les technologies modernes comme la mémoire Flash et les SSD ont-elles révolutionné le stockage des données ?",
+          "answer": "Elles ont considérablement augmenté les vitesses d'accès, réduit la taille physique, amélioré la fiabilité par rapport aux disques mécaniques."
+        },
+        {
+          "question_number": 5,
+          "question_text": "Quels sont les principaux défis liés à l'augmentation des capacités des mémoires modernes ?",
+          "answer": "Consommation d'énergie, dissipation thermique, latence, coût de fabrication, fiabilité à haute densité."
+        }
+      ]
+    }
+  ]
+}
